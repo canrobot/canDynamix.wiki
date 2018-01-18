@@ -6,6 +6,6 @@
 ### rosserial_python 패키지
  - 패키지 설치
    ```
-   sudo apt-get install ros-kinetic-rosserial-arduino
+   sudo apt-get install ros-kinetic-rosserial ros-kinetic-rosserial-arduino
    ```
  - [패키지 관련정보](http://wiki.ros.org/rosserial_python)
