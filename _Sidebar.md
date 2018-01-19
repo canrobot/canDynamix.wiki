@@ -8,6 +8,7 @@
  - [[라즈베리파이]]
  - [[아두이노]]
  - [[ROS 설치/설정]]
+ - [[테스트 방법]]
 
 ###### Develop
  - [[Develop Environment]]
